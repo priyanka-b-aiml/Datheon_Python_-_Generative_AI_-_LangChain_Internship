@@ -1,0 +1,24 @@
+Autonomous AI Agent - Tool Reference
+
+This project demonstrates an AI agent built using Python, LangChain, and Google Gemini.
+
+Available tools:
+
+1. web_search
+   Searches the web for relevant information and returns useful results.
+
+2. calculator
+   Performs mathematical calculations using a restricted set of safe operations.
+
+3. read_local_file
+   Reads the contents of the permitted local file named agent_notes.txt.
+
+The agent can select tools based on the user's question and combine tool results to generate a final response.
+
+Example tasks:
+- Search for the official Python website.
+- Calculate 125 multiplied by 24.
+- Read this file to learn about the available tools.
+
+Project purpose:
+To explore tool calling, autonomous task execution, and AI agent workflows using LangChain and Google Gemini.
