@@ -1,0 +1,11 @@
+Artificial Intelligence and Machine Learning
+
+Artificial Intelligence (AI) is a field of computer science that focuses on building systems capable of performing tasks that normally require human intelligence.
+
+Machine Learning (ML) is a branch of AI that enables computers to learn patterns from data and make predictions.
+
+Deep Learning uses neural networks with multiple layers to learn complex patterns from large datasets.
+
+Natural Language Processing (NLP) enables computers to process and understand human language.
+
+AI applications include healthcare, education, finance, agriculture, and transportation.
