@@ -1,149 +1,236 @@
-# 🚀 Datheon Academy | Generative AI & LangChain Internship
+# 🚀 Datheon Academy — Python + Generative AI + LangChain Internship
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge)" alt="Generative AI"/>
-&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)" alt="LangChain"/>
-&#x20; \<img src="[https://img.shields.io/badge/Projects-04-FF6B6B?style=for-the-badge](https://img.shields.io/badge/Projects-04-FF6B6B?style=for-the-badge)" alt="Four projects"/>
-\</p>
+<p align="center">
 
-\<p align="center">
-&#x20; \<b>From Python fundamentals to practical AI-powered applications.\</b>
-&#x20; \<br/>
-&#x20; A collection of four hands-on projects built during the Datheon Academy Python + Generative AI & LangChain Internship.
-\</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge" alt="Generative AI"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/Projects-04-FF6B6B?style=for-the-badge" alt="Four Projects"/>
 
-\<p align="center">
-&#x20; \<a href="[https://datheon-task4-chatbot-4k7dqyx3rdol4upc32dcia.streamlit.app/](https://datheon-task4-chatbot-4k7dqyx3rdol4upc32dcia.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🚀\_Launch_AI_Chatbot-Live_Demo-6C5CE7?style=for-the-badge](https://img.shields.io/badge/🚀_Launch_AI_Chatbot-Live_Demo-6C5CE7?style=for-the-badge)" alt="Launch AI Chatbot"/>
-&#x20; \</a>
-\</p>
+</p>
 
----
+<p align="center">
+  <b>Building intelligent applications with Python, LLMs, and Generative AI. 🤖</b>
+  <br/>
+  A collection of four hands-on projects developed as part of the Datheon Academy internship.
+</p>
 
-## ✨ About This Repository
-
-Welcome to my **Generative AI project portfolio!**
-
-This repository brings together four projects exploring how Large Language Models (LLMs) can extract information, answer questions from documents, use tools, and power interactive AI applications.
-
-Each project represents a step in my journey toward building practical AI and Machine Learning solutions.
-
-## 🧠 Project Showcase
-
-### 01 · Structured LLM Prompt Pipeline & JSON Extractor
-
-**Turning unstructured text into structured, validated data.**
-
-- 🤖 Integrates Google Gemini for information extraction.
-- 📦 Generates structured JSON output.
-- ✅ Uses Pydantic for schema validation.
-- 🛡️ Handles parsing and validation errors.
-
-**Tech stack:** Python · Google Gemini · Pydantic · JSON
-
-
+<p align="center">
+  <a href="https://datheon-task4-chatbot-4k7dqyx3rdol4upc32dcia.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-AI_CHATBOT-6C5CE7?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live AI Chatbot"/>
+  </a>
+</p>
 
 ---
 
-### 02 · RAG Document Q&A
+## 🌟 About This Repository
 
-**Making document-based question answering possible with AI.**
+Welcome to my **Python + Generative AI + LangChain Internship Projects** repository!
 
-- 📚 Explores Retrieval-Augmented Generation (RAG).
-- 🔎 Connects relevant document information with user questions.
-- 💬 Focuses on document-grounded answers.
+This repository brings together four practical projects exploring LLM-powered applications, structured information extraction, Retrieval-Augmented Generation (RAG), autonomous AI agents, and interactive AI chatbot development.
 
-**Focus:** Python · RAG · LLM-powered question answering
+Through these projects, I am developing practical skills in Python programming, prompt engineering, AI application development, data validation, and deploying AI-powered solutions.
 
+## 📂 Projects Overview
 
+### ⚡ Task 1 — Structured LLM Prompt Pipeline & JSON Extractor
+
+**Transforming unstructured text into structured, validated data using AI.**
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square" alt="Google Gemini"/>
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square" alt="Pydantic"/>
+<img src="https://img.shields.io/badge/JSON-000000?style=flat-square" alt="JSON"/>
+</p>
+
+**Key Features**
+
+- 🤖 Google Gemini integration for AI-powered information extraction.
+- 📝 Structured prompts for processing unstructured text.
+- 📦 JSON generation and structured output handling.
+- ✅ Pydantic schema validation.
+- 🛡️ Parsing, validation, and error handling.
+
+**Project Workflow**
+
+Unstructured Text → Structured Prompt → Gemini → JSON Parsing → Pydantic Validation → Validated Output
+
+<p>
+<a href="./Task-1/">
+<img src="https://img.shields.io/badge/Explore-Task_1-3776AB?style=for-the-badge" alt="Explore Task 1"/>
+</a>
+</p>
 
 ---
 
-### 03 · Autonomous AI Agent
+### 📚 Task 2 — RAG Document Q&A
 
-**Exploring AI systems that use tools to complete tasks.**
+**Exploring document-based question answering using Retrieval-Augmented Generation.**
 
-- 🧠 Applies language models to agent workflows.
-- 🛠️ Explores tool usage and task execution.
-- 🔄 Connects reasoning with practical actions.
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/RAG-16A085?style=flat-square" alt="RAG"/>
+<img src="https://img.shields.io/badge/LLMs-8E44AD?style=flat-square" alt="LLMs"/>
+<img src="https://img.shields.io/badge/Document_Q%26A-2980B9?style=flat-square" alt="Document Q&A"/>
+</p>
 
-**Focus:** Python · Generative AI · AI agents
+**Key Concepts**
 
+- 📄 Working with document-based information.
+- 🔎 Retrieving relevant context for user questions.
+- 🧠 Connecting retrieved information with language models.
+- 💬 Generating answers grounded in available document content.
 
+**Project Workflow**
+
+Documents → Retrieval → Relevant Context → Language Model → Answer
+
+<p>
+<a href="./Task-2/">
+<img src="https://img.shields.io/badge/Explore-Task_2-16A085?style=for-the-badge" alt="Explore Task 2"/>
+</a>
+</p>
 
 ---
 
-### 04 · Streamlit AI Chatbot
+### 🤖 Task 3 — Autonomous AI Agent
 
-**An interactive AI chatbot, deployed and accessible online.**
+**Exploring AI agents that combine language models, tools, and task execution.**
 
-- 💬 Interactive chat interface built with Streamlit.
-- 🤖 Google Gemini integration.
-- 🔗 LangChain-powered application workflow.
-- 🌐 Deployed using Streamlit Community Cloud.
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Generative_AI-8E44AD?style=flat-square" alt="Generative AI"/>
+<img src="https://img.shields.io/badge/AI_Agents-E67E22?style=flat-square" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/Automation-2C3E50?style=flat-square" alt="Automation"/>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://datheon-task4-chatbot-4k7dqyx3rdol4upc32dcia.streamlit.app/](https://datheon-task4-chatbot-4k7dqyx3rdol4upc32dcia.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/TRY_THE_LIVE_CHATBOT-6C5CE7?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/TRY_THE_LIVE_CHATBOT-6C5CE7?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Try the live chatbot"/>
-&#x20; \</a>
-\</p>
+**Key Concepts**
 
-**Tech stack:** Python · Streamlit · LangChain · Google Gemini
+- 🧠 Language-model-powered agent workflows.
+- 🛠️ Tool integration and task execution.
+- 🔄 Processing user instructions through an agent pipeline.
+- ⚙️ Exploring practical AI automation.
 
+**Project Workflow**
 
+User Request → Agent → Tool Selection → Execution → Response
+
+<p>
+<a href="./Task-3/">
+<img src="https://img.shields.io/badge/Explore-Task_3-E67E22?style=for-the-badge" alt="Explore Task 3"/>
+</a>
+</p>
+
+---
+
+### 💬 Task 4 — Streamlit AI Chatbot
+
+**Building and deploying an interactive AI chatbot powered by Google Gemini.**
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" alt="LangChain"/>
+<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square" alt="Google Gemini"/>
+</p>
+
+**Key Features**
+
+- 💬 Interactive chat interface using Streamlit.
+- 🤖 Google Gemini integration for AI-generated responses.
+- 🔗 LangChain-based language-model workflow.
+- 🌐 Online deployment using Streamlit Community Cloud.
+- 🔐 Secure API-key configuration through deployment secrets.
+
+<p align="center">
+  <a href="https://datheon-task4-chatbot-4k7dqyx3rdol4upc32dcia.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_TRY_THE_LIVE_CHATBOT-6C5CE7?style=for-the-badge&logo=streamlit&logoColor=white" alt="Try the live chatbot"/>
+  </a>
+</p>
+
+<p>
+<a href="./Task-4/">
+<img src="https://img.shields.io/badge/Explore-Task_4-6C5CE7?style=for-the-badge" alt="Explore Task 4"/>
+</a>
+</p>
 
 ---
 
 ## 🛠️ Technology Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,git,github](https://skillicons.dev/icons?i=python,git,github)" alt="Python, Git, and GitHub"/>
-\</p>
+| Technology | Purpose |
+|---|---|
+| Python | Core programming and application development |
+| Google Gemini | Language-model-powered functionality |
+| LangChain | Building LLM application workflows |
+| Pydantic | Structured data validation |
+| JSON | Machine-readable structured output |
+| Retrieval-Augmented Generation | Document-based question answering |
+| AI Agents | Tool-assisted task execution |
+| Streamlit | Interactive web application development |
+| Git & GitHub | Version control and project documentation |
 
-| Technology    | Application                               |
-| ------------- | ----------------------------------------- |
-| Python        | Core application development              |
-| Google Gemini | LLM-powered features                      |
-| LangChain     | LLM application workflows                 |
-| Pydantic      | Data validation                           |
-| JSON          | Structured data exchange                  |
-| RAG           | Document-grounded question answering      |
-| Streamlit     | Interactive web applications              |
-| GitHub        | Version control and project documentation |
+## 🏗️ Repository Structure
 
-## 🎯 Key Learning Outcomes
+```text
+Datheon_Python_-_Generative_AI_-_LangChain_Internship/
+│
+├── Task-1/
+│   ├── README.md
+│   └── datheon-task1-json-extractor.ipynb
+│
+├── Task-2/
+│   ├── README.md
+│   └── Task 2 project files
+│
+├── Task-3/
+│   ├── README.md
+│   └── Task 3 project files
+│
+├── Task-4/
+│   ├── README.md
+│   ├── app.py
+│   ├── requirements.txt
+│   └── .gitignore
+│
+└── README.md
+```
 
-- Building practical LLM-powered applications.
-- Designing structured prompts and JSON extraction pipelines.
-- Validating model outputs using Pydantic.
-- Exploring document retrieval and RAG workflows.
-- Understanding AI agent and tool-use concepts.
-- Developing and deploying an AI chatbot.
-- Documenting projects with Git and GitHub.
+*Note: This is the intended structure. The exact filenames may vary depending on the files included in each task folder.*
 
-## 👩‍💻 About Me
+## 🎯 Learning Outcomes
+
+- Integrating LLM APIs with Python applications.
+- Designing structured prompts and extracting validated JSON.
+- Exploring document retrieval and RAG-based question answering.
+- Understanding AI agents and tool-assisted workflows.
+- Developing interactive AI applications with Streamlit.
+- Deploying an AI chatbot for online access.
+- Organizing, documenting, and managing projects using GitHub.
+
+## 👩‍💻 About the Author
 
 **Priyanka Balamurugan**
-🎓 B.Tech Artificial Intelligence & Machine Learning
+
+🎓 B.Tech Artificial Intelligence & Machine Learning Student  
 💡 Aspiring AI/ML Developer
 
-I'm passionate about learning AI technologies, building practical projects, and continuously improving my programming and problem-solving skills.
-
-\<p align="center">   \<a href="[https://github.com/priyanka-b-aiml](https://github.com/priyanka-b-aiml)">     \<img src="[https://img.shields.io/badge/GitHub-View_My_Projects-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-View_My_Projects-181717?style=for-the-badge\&logo=github)" alt="GitHub profile"/>   \</a>   \<a href="[https://www.linkedin.com/in/priyanka-balamurugan-471915382/](https://www.linkedin.com/in/priyanka-balamurugan-471915382/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn profile"/>   \</a> \</p>
-
----
-
-\<p align="center">
-&#x20; \<b>BUILD · EXPERIMENT · LEARN · REPEAT\</b>
-&#x20; \<br/>
-&#x20; \<i>Turning ideas into AI-powered applications, one project at a time. 💜\</i>
-\</p>
-
-\<p align="center">
-&#x20; ⭐ If you find this project collection interesting, consider starring the repository!
-\</p>
+<p align="center">
+  <a href="https://github.com/priyanka-b-aiml">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/priyanka-balamurugan-471915382/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
 ---
 
-**Security note:** Never commit API keys, `.env` files, or other sensitive credentials. Use secure environment variables or deployment secrets.
+<p align="center">
+  <b>BUILD • EXPERIMENT • LEARN • REPEAT</b>
+  <br/>
+  Turning ideas into AI-powered applications, one project at a time. 🚀
+</p>
+
+**Security Reminder:** Never commit API keys, `.env` files, or sensitive credentials. Use environment variables or secure deployment secrets to configure API access.
